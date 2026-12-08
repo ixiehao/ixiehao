@@ -1,7 +1,3 @@
-# Hi, I'm iXiehao
-
-I'm an independent developer building free, open-source Mac apps for working with images, video, and files locally.
-
 [Personal site](https://ixiehao.github.io/) · [All repositories](https://github.com/ixiehao?tab=repositories)
 
 ## Images & video
