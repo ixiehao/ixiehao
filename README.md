@@ -16,16 +16,32 @@ I'm an independent developer building free, open-source Mac apps for media, lear
 
 ## Images & video
 
+<p align="center">
+  <a href="https://ixiehao.github.io/LumaView/en/"><img src="https://ixiehao.github.io/assets/projects/lumaview-overview-720.webp" alt="LumaView browses pictures in multiple windows, inspects EXIF data and reads PDFs." width="260" /></a>
+  <a href="https://ixiehao.github.io/Any2WebP/"><img src="https://ixiehao.github.io/assets/projects/any2webp-overview-720.webp" alt="Any2WebP compares GIF and WebP and converts, compresses and animates images." width="260" /></a>
+  <a href="https://ixiehao.github.io/MP4Flow/en/"><img src="https://ixiehao.github.io/assets/projects/mp4flow-overview-720.webp" alt="MP4Flow batch converts video to MP4, trims, crops and merges clips." width="260" /></a>
+</p>
+
 - **[LumaView](https://github.com/ixiehao/LumaView)** — Browse image folders, inspect EXIF data, and read PDFs. [Download LumaView](https://github.com/ixiehao/LumaView/releases/latest)
 - **[Any2WebP](https://github.com/ixiehao/Any2WebP)** — Convert images to WebP or turn image sequences and video clips into WebP or GIF animations. [Download Any2WebP](https://ixiehao.github.io/Any2WebP/download/)
 - **[MP4Flow](https://github.com/ixiehao/MP4Flow)** — Convert videos to MP4, trim, crop, rotate, and merge clips. Requires FFmpeg and ffprobe. [Download MP4Flow](https://github.com/ixiehao/MP4Flow/releases/latest)
 
 ## More for the Mac
 
+<p align="center">
+  <a href="https://ixiehao.github.io/ezNTFS/"><img src="https://ixiehao.github.io/assets/projects/ezntfs-overview-720.webp" alt="ezNTFS mounts external NTFS drives, verifies copies and safely ejects drives on Mac." width="360" /></a>
+  <a href="https://ixiehao.github.io/MacBetter/"><img src="https://ixiehao.github.io/assets/projects/macbetter-overview-720.webp" alt="MacBetter helps find free open-source Mac apps using search and filters." width="360" /></a>
+</p>
+
+<p align="center">
+  <a href="https://ixiehao.github.io/Yomigoyomi/"><img src="https://ixiehao.github.io/assets/projects/yomigoyomi-overview-720.webp" alt="Yomigoyomi displays Japanese reading with furigana, sentence audio and vocabulary in context." width="360" /></a>
+  <a href="https://github.com/ixiehao/chengwen"><img src="https://ixiehao.github.io/assets/projects/chengwen-overview-720.webp" alt="Chengwen searches supported music services and saves authorized tracks and lyrics." width="360" /></a>
+</p>
+
 - **[ezNTFS](https://github.com/ixiehao/ezNTFS)** — Write to external NTFS drives on Mac with macFUSE, verify copies, and safely eject drives. [Install ezNTFS](https://ixiehao.github.io/ezNTFS/)
 - **[MacBetter](https://github.com/ixiehao/MacBetter)** — Find free, open-source Mac apps with official download links, licenses, and system requirements. [Browse MacBetter](https://ixiehao.github.io/MacBetter/)
 - **[Yomigoyomi](https://github.com/ixiehao/Yomigoyomi)** — Read Japanese with furigana, listen to read-aloud, and review saved words in context. [Download Yomigoyomi](https://github.com/ixiehao/Yomigoyomi/releases/latest)
-- **[澄闻 Chengwen](https://github.com/ixiehao/chengwen)** — Search supported music services and save available tracks and lyrics. Requires FFmpeg and ffprobe. [Download Chengwen](https://github.com/ixiehao/chengwen/releases/latest)
+- **[澄闻 Chengwen](https://github.com/ixiehao/chengwen)** — Search supported music services and save authorized tracks and lyrics. Requires FFmpeg and ffprobe. [Download Chengwen](https://github.com/ixiehao/chengwen/releases/latest)
 
 ## Open data
 
