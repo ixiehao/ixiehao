@@ -2,7 +2,7 @@
 
 I'm an independent developer building free, open-source Mac apps for media, learning, and everyday work, plus open data.
 
-[Personal site](https://ixiehao.github.io/) · [All repositories](https://github.com/ixiehao?tab=repositories)
+[Personal site](https://ixiehao.github.io/) · [All repositories](https://github.com/ixiehao?tab=repositories) · [Support my work on Afdian](https://ifdian.net/a/ixiehao)
 
 ## Find the right video
 
