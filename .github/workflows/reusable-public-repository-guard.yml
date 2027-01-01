@@ -1,0 +1,51 @@
+name: Reusable public repository guard
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Privacy and documentation
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the inspected repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+          path: project
+      - name: Check out the verified scanner
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: ixiehao/ixiehao
+          ref: a0a213e4ace47a505d51fd79cec7b97affae5741
+          persist-credentials: false
+          path: validator
+      - name: Inspect Git objects and new commit identities
+        shell: bash
+        env:
+          REPOSITORY: ${{ github.repository }}
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -eu
+          args=(--repo project --repository "$REPOSITORY" --ref HEAD)
+          if [[ "$REPOSITORY" == "ixiehao/ixiehao" ]]; then args+=(--profile); fi
+          if [[ "$EVENT_NAME" == pull_request ]]; then
+            args+=(--base "$PR_BASE")
+          elif [[ "$EVENT_NAME" == push ]]; then
+            if [[ "$BEFORE" =~ ^0+$ ]]; then
+              if git -C project rev-parse --verify origin/main >/dev/null 2>&1; then
+                args+=(--base origin/main)
+              fi
+            else
+              args+=(--base "$BEFORE")
+            fi
+          fi
+          python3 -B validator/scripts/public_repo_guard.py "${args[@]}"
