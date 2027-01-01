@@ -5,18 +5,18 @@ I'm an independent developer building free, open-source Mac apps for media, lear
 ## Video tools
 
 <p align="center">
-  <a href="https://ixiehao.github.io/VideoLocator/"><img src="https://ixiehao.github.io/assets/projects/video-locator-overview-720.webp" alt="Video Locator: find videos by tag or scene and jump to the matching moment" width="360" /></a>
-  <a href="https://ixiehao.github.io/NextFramePlayer/"><img src="assets/projects/nextframeplayer-overview-720.webp" alt="NextFramePlayer: browse video frame by frame with filmstrip previews" width="360" /></a>
+  <a href="https://ixiehao.github.io/ClipLocate/"><img src="https://ixiehao.github.io/ClipLocate/assets/share-cliplocate-en.png" alt="ClipLocate finds local videos by tag or scene and jumps to the matching moment" width="360" /></a>
+  <a href="https://ixiehao.github.io/ClipGlance/"><img src="https://ixiehao.github.io/ClipGlance/assets/social/og-en.png" alt="ClipGlance pauses on the exact frame with a filmstrip under the timeline" width="360" /></a>
 </p>
 
 <p align="center">
-  <a href="https://ixiehao.github.io/ShotMap/"><img src="https://ixiehao.github.io/assets/projects/shotmap-overview-720.webp" alt="ShotMap: find the clip by its highlights using a contact sheet with timecodes" width="360" /></a>
+  <a href="https://ixiehao.github.io/ClipArray/"><img src="https://ixiehao.github.io/ClipArray/assets/share-highlights-en.png" alt="ClipArray combines selected highlight frames into a contact sheet with timecodes" width="360" /></a>
   <a href="https://ixiehao.github.io/MP4Flow/en/"><img src="https://ixiehao.github.io/assets/projects/mp4flow-overview-720.webp" alt="MP4Flow converts videos to MP4, trims, crops and merges clips." width="360" /></a>
 </p>
 
-- **[Video Locator](https://github.com/ixiehao/VideoLocator)** — Find videos in your local library by tag or scene description, then jump to the matching moment. Visual search is optional and requires Apple Silicon. [Website](https://ixiehao.github.io/VideoLocator/) · [Download](https://github.com/ixiehao/VideoLocator/releases/latest)
-- **[NextFramePlayer](https://github.com/ixiehao/NextFramePlayer)** — Browse video frame by frame with filmstrip previews and frame-exact seeking, or embed the same player as NextFramePlayerKit in your own Mac app. Requires macOS 13+. [Website](https://ixiehao.github.io/NextFramePlayer/) · [Download](https://github.com/ixiehao/NextFramePlayer/releases/latest)
-- **[ShotMap](https://github.com/ixiehao/ShotMap)** — Choose highlight frames and save one contact sheet per video, with optional filenames and timecodes, to find the right clip at a glance. [Website](https://ixiehao.github.io/ShotMap/) · [Download](https://github.com/ixiehao/ShotMap/releases/latest)
+- **[ClipLocate](https://github.com/ixiehao/ClipLocate)** — Find videos in your local library by tag or scene description, then jump to the matching moment. Visual search is optional and requires Apple Silicon. [Website](https://ixiehao.github.io/ClipLocate/) · [Download](https://github.com/ixiehao/ClipLocate/releases/latest)
+- **[ClipGlance](https://github.com/ixiehao/ClipGlance)** — Browse video frame by frame with filmstrip previews and frame-exact seeking, or embed the same player as NextFramePlayerKit in your own Mac app. Requires macOS 13+. [Website](https://ixiehao.github.io/ClipGlance/) · [Download](https://github.com/ixiehao/ClipGlance/releases/latest)
+- **[ClipArray](https://github.com/ixiehao/ClipArray)** — Choose highlight frames and save one contact sheet per video, with optional filenames and timecodes, to find the right clip at a glance. [Website](https://ixiehao.github.io/ClipArray/) · [Download](https://github.com/ixiehao/ClipArray/releases/latest)
 - **[MP4Flow](https://github.com/ixiehao/MP4Flow)** — Convert videos to MP4, trim, crop, rotate, and merge clips. Requires FFmpeg and ffprobe. [Download MP4Flow](https://github.com/ixiehao/MP4Flow/releases/latest)
 
 ## Images & animation
